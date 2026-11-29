@@ -1,3 +1,15 @@
+/*Xây dựng lớp TL (tủ lạnh) có các thuộc tính: tên sản phẩm, mầu sắc, giá bán. Hãy
+cài đặt lớp tủ lạnh với các thuộc tính nêu trên và các phương thức/hàm sau:
+- Phương thức khởi tạo: để khởi gán các giá trị mặc định và giá trị bất kỳ các giá
+trị cho các thuộc tính.
+- Phương thức toán tử !: trả về true nếu TL có giá bán lớn hơn 250 và có màu
+trắng, ngược lại trả về fasle.
+- Phương thức toán tử +: để cộng giá bán của 2 TL nếu có cùng tên sản phẩm.
+- Hàm toán tử nhập (>>), xuất (<<): để nhập và xuất thông tin của lớp TL.
+- Phương thức toán tử >: trả về true nếu hai TL có cùng tên sản phẩm, cùng giá
+bán và cùng màu sắc, ngược lại trả về fasle.
+- Xây dựng hàm main sử dụng các phương thức/hàm ở trên để nhập thông tin tủ
+lạnh A và B (sử dụng phương thức khởi tạo). Hãy kiểm tra tủ lạnh nào vừa có */
 #include <iostream>
 #include <fstream>
 #include <cstring>

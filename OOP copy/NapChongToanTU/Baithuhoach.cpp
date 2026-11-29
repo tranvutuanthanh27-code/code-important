@@ -1,3 +1,15 @@
+/*Cài đặt lớp HANG(MAH, TENH, DG, SL, NAM) và Phương thức khởi tạo có
+đối và không đối. Cài đặt hàm toán tử nhập/ xuất cho 1 đối tượng Hàng.
+Viết hàm main:
+- Nhập vào 1 danh sách gồm n mặt hàng, In danh sách vừa nhập vào tệp
+HANGNHAP.DAT.
+- Cho biết trong danh sách vừa nhập có mặt hàng “IPHONE 12” không.
+- Sắp xếp danh sách hàng theo chiều tăng dần của thành tiền, xuất danh
+sách vào tệp HANGSORT.TXT.
+- Xóa mặt hàng có mã H005 ra khỏi danh sách, xuất danh sách đã xóa vào
+tệp HANGREMOVE.TXT.
+- Xóa mọi mặt hàng có đơn giá nhỏ hơn 20 ra khỏi danh sách, xuất danh
+sách đã xóa vào tệp HANGREMOVE.TXT. */
 #include <iostream>
 #include <fstream>
 using namespace std;

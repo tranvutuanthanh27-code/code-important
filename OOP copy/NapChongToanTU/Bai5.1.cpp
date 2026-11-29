@@ -1,3 +1,12 @@
+/*Phép nhân, chia, cộng, trừ hai phân thức được định nghĩa như sau:
+Hãy xây dựng một lớp Phân số với các thuộc tính Tử số, Mẫu số và các phương thức:
+Hàm toán tử nhập: nhập các giá trị của tử số và mẫu số.
+Hàm toán tử xuất: đưa phân số ra màn hình (dưới dạng Tử_Số/ Mẫu_số).
+Các phương thức toán tử: nhân, chia, cộng, trừ hai phân số.
+Phương thức toán tử tính giá trị: trả về giá trị kiểu thực là Tử_Số/ Mẫu_Số.
+Viết chương trình chính nhập hai phân số, đưa ra màn hình (sau đó đưa vào tệp) các
+phân số là tích, thương, tổng, hiệu của hai phân số vừa nhập kèm theo giá trị của phân
+số kết quả.*/
 #include <iostream>
 #include <fstream>
 using namespace std;

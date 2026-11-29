@@ -1,8 +1,16 @@
+
+/*Câu 2 : (4 điểm) : Cho lớp đồ uống có các thuộc tính mã đồ uống, tên đồ uống, giá tiền, dung tích(ml).
+Hãy cài đặt lớp đồ uống với các thuộc tính nêu trên và :
+ -Phương thức khởi tạo không đối và có đối để khởi gán giá trị cho các thuộc tính.
+ - Hàm toán tử nhập / xuất thông tin đồ uống.
+ - Phương thức toán tử trả về giá trị true nếu một đồ uống thỏa mãn đồng thời các điều kiện sau : giá tiền > 25.000 và dung tích < 350 ml.Ngược lại, trả về false.
+ - Hàm main() sử dụng các phương thức / toán tử ở trên để nhập vào thông tin của hai đồ uống.
+ Hiển thị thông tin của hai đồ uống.Hãy kiểm tra từng đồ uống xem có thỏa mãn điều kiện trên hay không.
+ In kết quả tương ứng cho từng đồ uống.Toàn bộ kết quả được in ra màn hình và ghi vào tệp */
 #include <iostream>
 #include <fstream>
-#include <cstring>
-using namespace std;
-
+#include <cstring>   
+  using namespace std;
 class douong
 {
 private:

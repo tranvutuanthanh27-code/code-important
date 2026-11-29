@@ -1,3 +1,15 @@
+/*Câu 5:
+Xây dựng lớp VECTOR trong không gian ba chiều gồm các thuộc tính x, y, z. Và
+các phương thức sau:
+- Hàm toán tử nhập (>>): để nhập tọa độ của vector.
+- Hàm toán tử xuất (<<): để hiển thị tọa độ của vector ra màn hình.
+- Phương thức toán tử +: để cộng hai véc tơ (Cho hai véc tơ A(x1,y1,z1) và
+B(x2,y2,z1) thì A + B là véc tơ có tọa độ (x1+x2, y1+y2, z1+z2).
+- Phương thức toán tử >: để so sánh vector A lớn hơn vector B nếu tất cả thuộc
+tính của A có giá trị lớn hơn các thuộc tính tương ứng của B.
+Viết hàm main thực hiện nhập vào hai véc tơ A và B (sử dụng hàm toán tử nhập). Kiểm
+tra A có lớn hơn B hay không? Tính tổng của chúng và in kết quả ra màn hình. Sau đó
+lưu vào tệp với tên “Vector.txt”.*/
 #include <iostream>
 #include <fstream>
 using namespace std;

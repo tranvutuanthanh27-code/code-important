@@ -1,3 +1,13 @@
+/*Câu 6: Cài đặt lớp HH (Hình hộp chữ nhật) có các thuộc tính chiều dài, chiều rộng,
+chiều cao và các phương thức sau:
+- Phương thức khởi tạo: khởi gán các giá trị mặc định và bất kỳ cho thuộc tính.
+- Phương thức tính thể tích của hình hộp chữ nhật (thể tích = dài * rộng * cao).
+- Hàm toán tử xuất (<<): xuất các thuộc tính và thể tích của hình hộp chữ nhật.
+- Phương thức toán tử +: để cộng hai hình hộp chữ nhật (cộng tương ứng các thuộc
+tính).
+Viết hàm main khai báo hai đối tượng P và Q thuộc lớp HH. Khởi gán giá trị cho các
+hệ số của P và Q. Tính tổng hai hình hộp chữ nhật ở trên. Xuất thông tin của P, Q và
+tổng ra màn hình và lưu vào tệp với tên “hinhhop.txt”*/
 #include <iostream>
 #include <fstream>
 using namespace std;

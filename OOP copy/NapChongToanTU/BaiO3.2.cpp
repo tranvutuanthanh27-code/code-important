@@ -1,3 +1,10 @@
+/*Xây dựng lớp Hình tam giác với ba thuộc tính a, b, c là ba cạnh của tam giác và các
+phương thức/ hàm sau:
+Phương thức toán tử: trả về chu vi tam giác.
+Hàm toán tử nhập: Nhập ba cạnh của tam giác từ thiết bị nhập.
+Hàm toán tử xuất: xuất ba cạnh và chu vi của tam giác ra thiết bị xuất.
+Xây dựng chương trình chính khai báo và nhập thông tin của hai tam giác P và Q từ
+bàn phím. Xuất thông tin của P và Q vào tệp với tên tệp là INOUT.txt. */
 #include <iostream>
 using namespace std;
 

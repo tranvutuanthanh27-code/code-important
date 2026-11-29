@@ -1,3 +1,12 @@
+/*Xây dựng lớp Tam thức bậc hai với các thuộc tính là các hệ số a, b, c kiểu thực và các
+phương thức:
+-Phương thức khởi tạo: khởi gán các giá trị của các hệ số a, b, c.
+-Hàm toán tử xuất: in tam thức lên màn hình (có dạng ax2+bx+c )
+-Phương thức toán tử “Đổi dấu tam thức”: đổi dấu các hệ số a, b, c.
+-Phương thức toán tử cộng, trừ hai tam thức (cộng và trừ các hệ số tương ứng).
++ Xây dựng chương trình chính khai báo hai tam thức. Khởi gán giá trị cho các hệ số và
+đảo dấu của hai tam thức. In các tam thức đã đảo dấu ra màn hình. Tính và in ra màn
+hình các tam thức là tổng và hiệu của hai tam thức đã đảo dấu ở trên. */
 #include <iostream>
 using namespace std;
 class TamGiac
