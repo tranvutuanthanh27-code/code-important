@@ -1,0 +1,4 @@
+Ma do uong :DU01 || Ten do uong :Orange Juice || Gia Ban : 26 || Dung tich : 200
+Ma do uong :DU02 || Ten do uong :Apple Juice || Gia Ban : 24 || Dung tich : 300
+Do Uong 1 tho man gia > 25.000 and dung tich < 350ml
+Do Uong khong thoa man dieu kien

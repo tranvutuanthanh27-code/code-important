@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tách id</title>
+    <style>
+        table {
+            border: 2px solid black;
+            margin: 20px auto;
+            background-color: darkviolet;
+        }
+
+        th,
+        td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        input {
+            width: 200px;
+        }
+    </style>
+    <script>
+        function tach() {
+            var str = window.document.nhap.email.value;
+            var id = str.split("@")[0];
+            window.document.nhap.id.value = id;
+        }
+    </script>
+</head>
+
+<body>
+    <form name="nhap">
+        <table>
+            <tr>
+                <th colspan="2">Tách ID</th>
+            </tr>
+            <tr>
+                <td>Nhập Email : </td>
+                <td><input type="text" name="email"></td>
+            </tr>
+            <tr>
+                <td>ID : </td>
+                <td><input type="text" name="id"></td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <input type="button" value="Tách" onclick="tach()">
+                    <input type="reset" value="Xoá">
+                </td>
+            </tr>
+        </table>
+
+    </form>
+</body>
+
+</html>

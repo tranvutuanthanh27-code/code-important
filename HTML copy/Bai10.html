@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #header {
+            background: white;
+            justify-content: space-between;
+            display: flex;
+            align-items: center;
+            height: 50px;
+            padding: 0 100px;
+        }
+
+        #header input {
+            width: 500px;
+            height: 20px;
+        }
+
+        #card {
+            background-color: red;
+            color: white;
+            padding: 3px 6px;
+        }
+
+        #card:hover {
+            background-color: rgb(198, 12, 227);
+            color: white;
+        }
+
+        #menu {
+            background: black;
+            height: 35px;
+        }
+
+        #menu ul {
+            display: flex;
+            padding: 0;
+        }
+
+        #menu ul li {
+            list-style-type: none;
+            line-height: bold;
+            padding: 0 3em;
+            border-left: 1px solid white;
+            margin: 1px 2px;
+        }
+
+        #menu a {
+            text-decoration: none;
+            color: white;
+        }
+
+        #menu .con-menu {
+            display: none;
+        }
+
+        #menu li:hover .con-menu {
+            display: inline;
+            background: white;
+            position: absolute;
+            /* định dạng vị trí*/
+            left: 0;
+            top: 100%;
+            border: 1px solid #ccc;
+            min-width: 100%;
+        }
+
+        #menu li:hover li a {
+            color: black;
+            padding: 10px;
+            display: block;
+        }
+
+        #menu li:hover {
+            background-color: #FF3399;
+        }
+
+        #menu ul li {
+            position: relative;
+            /* cái này rất quan trọng nó giống mỏ neo cố định phần con giống cha */
+        }
+
+        #content {
+            background: white;
+            justify-content: space-between;
+            display: flex;
+            padding: 20px;
+
+        }
+
+        #content .product-card {
+            width: 30%;
+            margin: 0;
+
+        }
+
+        #content .product-card img {
+            width: 400px;
+            height: 500px;
+
+        }
+
+        #content .product-info {
+            border: 1px solid black;
+            background-color: #003366;
+            text-align: center;
+            padding: 15px;
+            width: auto;
+        }
+
+        #content .product-info a {
+            color: white;
+            text-decoration: none;
+        }
+
+        #content .product-info:hover {
+            background-color: #FFFF66;
+        }
+
+        #content .product-info .price-new {
+            color: red;
+        }
+
+        #content .product-info .price-old {
+            color: white;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div id="header">
+        <img src="loggo.png" alt="LOGO" height="50px" width="150px">
+        <input type="text" width="10px" height="20px">
+        <span id="card">$0.00 item(s) - 10.00$</span>
+    </div>
+    <div id="menu">
+        <ul>
+            <li><a href="">^HOME</a></li>
+            <li><a href="">WOMEN</a></li>
+            <li><a href="">MEN</a>
+                <ul class="con-menu">
+                    <li><a href=""><b>Clothing(0)</b></a></li>
+                    <li><a href="">Coats</a></li>
+                    <li><a href="">T_Shirts</a></li>
+                    <li><a href="">Tennis</a></li>
+                </ul>
+            </li>
+            <li><a href="">BOOKS</a></li>
+            <li><a href="">JEWELRY</a></li>
+            <li><a href="">CLOTHING</a></li>
+            <li><a href="">JEANS</a></li>
+            <li><a href="">BLOG</a></li>
+            <li><a href="">ACCESSORIES</a></li>
+            <li><a href="">THE GIRL RACING BICYCLE</a></li>
+        </ul>
+    </div>
+
+    <div id="content">
+        <div class="product-card">
+            <img src="dienthoai.jpg" alt="Điện thoại">
+            <div class="product-info">
+                <a href="#" class="product-name">Iphone 15 plus</a>
+                <div class="stars">★★★★★</div>
+                <div class="prices">
+                    <span class="price-new">$98.00</span>
+                    <span class="price-old">$122.00</span>
+                </div>
+            </div>
+        </div>
+        <!--Sp2-->
+
+        <div class="product-card">
+            <img src="laptop.jpg" alt="Laptop">
+            <div class="product-info">
+                <a href="#" class="product-name">LapTop Gaming</a>
+                <div class="stars">★★★★★</div>
+                <div class="prices">
+                    <span class="price-new">$98.00</span>
+                    <span class="price-old">$122.00</span>
+                </div>
+            </div>
+        </div>
+        <!--Sp3-->
+
+        <div class="product-card">
+            <img src="tainghe.png" alt="Tai Nghe">
+            <div class="product-info">
+                <a href="#" class="product-name">Tai Nghe Gaming</a>
+                <div class="stars">★★★★★</div>
+                <div class="prices">
+                    <span class="price-new">$98.00</span>
+                    <span class="price-old">$122.00</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>

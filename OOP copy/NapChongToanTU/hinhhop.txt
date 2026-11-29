@@ -1,0 +1,8 @@
+<> Hinh Chu Nhat P <>
+ Chieu dai : 2 || Chieu rong : 3 || Chieu Cao :4 || The Tich :24
+
+<> Hinh Chu Nhat Q <>
+ Chieu dai : 5 || Chieu rong : 7 || Chieu Cao :9 || The Tich :315
+
+<> Tong Hai Hinh Chu Nhat <>
+ Chieu dai : 7 || Chieu rong : 10 || Chieu Cao :13 || The Tich :910

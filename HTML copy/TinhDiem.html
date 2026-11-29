@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tinh Tổng Điểm</title>
+    <style>
+        table {
+            background: gainsboro;
+            border: 2px solid black;
+            margin: 20px auto;
+        }
+
+        th,
+        td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        .a {
+            width: 300px;
+        }
+
+        .an:hover {
+            background-color: yellow;
+            color: red;
+
+        }
+    </style>
+    <script>
+        function Tinh() {
+            var T = parseFloat(document.getElementById('diemToan').value);
+            var NN = parseFloat(document.getElementById('diemNN').value);
+            var V = parseFloat(document.getElementById('diemVan').value);
+            if (isNaN(T) || isNaN(NN) || isNaN(V)) {
+                alert("Vui lòng nhập đầy đủ điểm các môn!");
+                return;
+            }
+
+
+            if (T < 0 || T > 10 || NN < 0 || NN > 10 || V < 0 || V > 10) {
+                alert("Điểm số phải từ 0 đến 10, vui lòng nhập lại!");
+                return;
+            }
+            var tong = T + NN + V;
+
+            document.getElementById('tongDiem').value = tong;
+            if (T + NN + V >= 15 && T > 0 && V > 0 && NN > 0) {
+                document.getElementById('ketQua').value = "Đỗ";
+            } else {
+                document.getElementById('ketQua').value = "Trượt";
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <form>
+        <table>
+            <tr>
+                <th colspan="2">Quản Lý Điểm</th>
+            </tr>
+            <tr>
+                <td>Mã học sinh:</td>
+                <td><input class="a" type="text" id="mahs"></td>
+            </tr>
+            <tr>
+                <td>Họ Tên</td>
+                <td><input class="a" type="text" id="hoTen"></td>
+            </tr>
+            <tr>
+                <td>Điểm Toán</td>
+                <td><input type="number" class="a" id="diemToan" min="0" max="10" step="any"></td>
+            </tr>
+            <tr>
+                <td>Điểm Văn</td>
+                <td><input type="number" class="a" id="diemVan" min="0" max="10" step="any"></td>
+            </tr>
+            <tr>
+                <td>Điểm Ngoại ngữ</td>
+                <td><input type="number" class="a" id="diemNN" min="0" max="10" step="any"></td>
+            </tr>
+            <tr>
+                <td>Tổng điểm</td>
+                <td><input type="text" class="a" id="tongDiem" readonly></td>
+            </tr>
+            <tr>
+                <td>Kết quả</td>
+                <td><input type="text" class="a" id="ketQua" readonly></td>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align: center;">
+                    <input class="an" type="button" value="Tính" onclick="Tinh()">
+                    <input class="an" type="reset" value="Xoá">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+
+</html>

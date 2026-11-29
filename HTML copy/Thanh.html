@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 4 - Kiểm tra Regex</title>
+</head>
+
+<body>
+
+    <h3>Kiểm tra chuỗi theo biểu thức chính quy (Bài 4)</h3>
+    <label for="inputString">Nhập vào một chuỗi: </label>
+    <input type="text" id="inputString" placeholder="Ví dụ: ABCx123">
+    <button onclick="kiemTra()">Kiểm tra</button>
+
+    <p id="ketQua"></p>
+
+    <script>
+        function kiemTra() {
+            // Lấy giá trị chuỗi nhập vào từ input
+            var str = document.getElementById('inputString').value;
+
+            // Định nghĩa biểu thức chính quy theo yêu cầu
+            var regex = /ABC[xyz].+/;
+
+            // Kiểm tra tính thỏa mãn của chuỗi
+            if (regex.test(str)) {
+                document.getElementById('ketQua').innerText = "Chuỗi THỎA MÃN quy tắc!";
+                document.getElementById('ketQua').style.color = "green";
+            } else {
+                document.getElementById('ketQua').innerText = "Chuỗi KHÔNG thỏa mãn quy tắc!";
+                document.getElementById('ketQua').style.color = "red";
+            }
+        }
+    </script>
+
+</body>
+
+</html>

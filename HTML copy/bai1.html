@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karaoke</title>
+    <style>
+        table {
+            background-color: aqua;
+            margin: 20px auto;
+            border: 2px solid black;
+        }
+
+        th,
+        td {
+            border: 1px solid black;
+            padding: 20px;
+        }
+
+        input {
+            width: 300px;
+        }
+    </style>
+    <script>
+        function Tinh() {
+            var vao = parseFloat(document.getElementById('giovao').value);
+            var ra = parseFloat(document.getElementById('giora').value);
+            var tinhtong = 0;
+            if (vao >= ra || isNaN(vao) || isNaN(ra) || vao < 0 || vao >= 24 || ra < 0 || ra >= 24) {
+                alert("Vui lòng nhập giờ hợp lệ (Giờ ra phải lớn hơn giờ vào)!");
+                return;
+            }
+            if (ra < 18.00) {
+                tinhtong = (ra - vao) * 40000;
+            } else if (vao >= 18.00) {
+                tinhtong = (ra - vao) * 60000;
+            } else {
+                tinhtong = (18.00 - vao) * 40000 + (ra - 18.00) * 60000;
+            }
+            document.getElementById('tongtien').value = tinhtong.toLocaleString('vi-VN') + "VND";
+        }
+        // TINH n ;
+        // function Tinh() {
+        //     var n = parseInt(document.getElementById('son').value);
+        //     if (n < 0) {
+        //         alert("Vui long nhap lai n!");
+        //         return;
+        //     }
+        //     var tong = 0;
+        //     for (var i = 0; i < n; i++) {
+        //         if (i % 2 != 0) {
+        //             tong = tong + i;
+        //         }
+        //     }
+        //     document.getElementById('tongtien').value = tong;
+        // }
+        function Xoa() {
+            document.getElementById('vao').value = "";
+            document.getElementById('ra').value = "";
+            document.getElementById('tongtien').value = "";
+        }
+    </script>
+</head>
+
+<body>
+    <table>
+        <tr>
+            <th colspan="2"> Tinh tien karaoke</th>
+        </tr>
+        <!-- <tr>
+            <td> n :</td>
+            <td><input type="number" id="son"></td>
+        </tr> -->
+        <tr>
+            <td>Giờ vào :</td>
+            <td><input type="number" id="giovao"></td>
+        </tr>
+        <tr>
+            <td>Giờ ra :</td>
+            <td><input type="number" id="giora"></td>
+        </tr>
+        <tr>
+            <td>Tổng tiền</td>
+            <td><input type="text" id="tongtien" readonly></td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                <input type="button" onclick="Tinh()" value="Tính">
+                <input type="button" onclick="Xoa()" value="Xoá">
+            </td>
+        </tr>
+    </table>
+</body>
+
+</html>

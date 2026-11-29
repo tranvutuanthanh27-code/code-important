@@ -1,0 +1,5 @@
+<> Tu lanh A vua co mau trang va gia > 250 <>
+<> Tu lanh B vua co mau trang va gia > 250 <>
+
+<> Tong gia ban cua 2 tu lanh la :600
+<> Hai San Pham Cung Ten , Mau Sac , Gia Ban <>

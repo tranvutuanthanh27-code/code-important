@@ -1,0 +1,4 @@
+Ma Hang :MH01 || Ten Hang :IPHONE 12 || Don Gia :19 || So Luong :4 || Nam :2021 || Thanh Tien :76
+Ma Hang :H005 || Ten Hang :Cao Su || Don Gia :20 || So Luong :5 || Nam :2021 || Thanh Tien :100
+Ma Hang :H002 || Ten Hang :Op Iphone || Don Gia :19 || So Luong :6 || Nam :2020 || Thanh Tien :114
+Ma Hang :H004 || Ten Hang :Xe May || Don Gia :22 || So Luong :7 || Nam :2022 || Thanh Tien :154

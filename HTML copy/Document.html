@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<!-- saved from url=(0047)file:///Users/mac/Documents/coder/HTML/vd2.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table {
+            background-color: aquamarine;
+            border: 2px solid black;
+            margin: 20px auto;
+        }
+
+        th,
+        td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        input {
+            width: 250px;
+        }
+
+        .buttons {
+            text-align: center;
+            width: 100px;
+            cursor: pointer;
+        }
+
+        .buttons:hover {
+            background-color: yellow;
+            color: red;
+        }
+    </style>
+
+    <script>
+        function Tong() {
+            var vao = parseFloat(document.getElementById('giovao').value);
+            var ra = parseFloat(document.getElementById('giora').value);
+            var tinhtong = 0;
+            if (vao >= ra) {
+                alert("Vui lòng nhập giờ hợp lệ (Giờ ra phải lớn hơn giờ vào)!");
+                return;
+            }
+            if (ra < 18.00) {
+                tinhtong = (ra - vao) * 40000;
+            } else if (vao >= 18.00) {
+                tinhtong = (ra - vao) * 60000;
+            } else {
+                tinhtong = (18.00 - vao) * 40000 + (ra - 18.00) * 60000;
+            }
+            document.getElementById('tongtien').value = tinhtong.toLocaleString('vi-VN') + "VND";
+        }
+
+        function Xoa() {
+            document.getElementById('giovao').value = "";
+            document.getElementById('giora').value = "";
+            document.getElementById('tongtien').value = "";
+
+        }
+    </script>
+</head>
+
+<body>
+    <table>
+        <tbody><tr>
+            <th colspan="2">Tính Tiền Karaoke</th>
+        </tr>
+        <tr>
+            <td>Giờ Vào</td>
+            <td><input type="number" id="giovao" placeholder="nhập thời gian vào...(VD : 18.00)"></td>
+        </tr>
+        <tr>
+            <td>Giờ Ra</td>
+            <td><input type="number" id="giora" placeholder="nhập thời gian ra...(VD : 21.00)"></td>
+        </tr>
+        <tr>
+            <td>Tổng Tiền</td>
+            <td><input type="text" id="tongtien" readonly=""></td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                <button class="buttons" onclick="Xoa()">Xoá</button>
+                <button class="buttons" onclick="Tong()">Tổng</button>
+            </td>
+
+        </tr>
+    </tbody></table>
+
+
+</body></html>

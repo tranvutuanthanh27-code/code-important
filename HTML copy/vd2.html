@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table {
+            background-color: aqua;
+            margin: 20px auto;
+            border: 1px solid black;
+        }
+
+        td,
+        th {
+            padding: 20px;
+            border: 1px solid black;
+        }
+
+        input {
+            width: 300px;
+        }
+    </style>
+    <script>
+        function Tinh() {
+            var toan = parseFloat(document.getElementById('diemtoan').value);
+            var van = parseFloat(document.getElementById('diemvan').value);
+            var nn = parseFloat(document.getElementById('diemnn').value);
+            if (isNaN(toan) || isNaN(van) || isNaN(nn)) {
+                alert(" Vui Lòng Nhập đúng điểm các môn !")
+                return;
+            }
+            if (toan < 0 || toan > 10 || van < 0 || van > 10 || nn < 0 || nn > 10) {
+                alert(" Nhập Điểm chỉ từ 0 - 10 !")
+                return;
+            }
+            var tongdiem = toan + van + nn;
+            document.getElementById('tong').value = tongdiem;
+            if (tongdiem >= 15 && toan > 0 && van > 0 && nn > 0) {
+                document.getElementById('kq').value = "ĐỖ";
+            } else {
+                document.getElementById('kq').value = "TRƯỢT";
+            }
+        }
+        function Xoa() {
+            document.getElementById('diemtoan').value = "";
+            document.getElementById('diemvan').value = "";
+            document.getElementById('diemnn').value = "";
+            document.getElementById('tong').value = "";
+            document.getElementById('kq').value = "";
+        }
+    </script>
+
+</head>
+
+
+
+<body>
+
+    <table>
+        <tr>
+            <th colspan="2"> Quản lý điểm </th>
+        </tr>
+
+        <tr>
+            <td> Mã học sinh : </td>
+            <td><input type="number" placeholder=" Mã Sinh Viên "></td>
+        </tr>
+
+        <tr>
+            <td>Họ Tên</td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>Điểm Toán</td>
+            <td><input type="number" id="diemtoan"></td>
+        </tr>
+
+        <tr>
+            <td>Điểm Văn</td>
+            <td><input type="number" id="diemvan"></td>
+        </tr>
+        <tr>
+            <td>Điểm NN</td>
+            <td><input type="number" id="diemnn"></td>
+        </tr>
+        <tr>
+            <td>Tổng Điểm</td>
+            <td><input type="number" readonly id="tong"></td>
+        </tr>
+        <tr>
+            <td>Kêt quả</td>
+            <td><input type="text" readonly id="kq"></td>
+        </tr>
+        <tr>
+            <td colspan="2" style="text-align: center;">
+                <input type="button" value="Tính" onclick="Tinh()">
+                <input type="button" value="Xoá" onclick="Xoa()">
+            </td>
+        </tr>
+    </table>
+
+</body>
+
+</html>

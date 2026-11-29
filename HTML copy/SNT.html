@@ -1,0 +1,89 @@
+<!DOC<!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Tính Tổng số lẻ</title>
+    </head>
+    <style>
+        table {
+            border: 2px solid black;
+            background: #a9649d;
+            margin: 20px auto;
+        }
+
+        td,
+        th {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        .a {
+            width: 300px;
+        }
+
+        .an {
+            cursor: pointer;
+        }
+
+        .an:hover {
+            background-color: yellow;
+            color: red;
+        }
+    </style>
+    <script>
+        function Songuyento(x) {
+            if (x < 2) {
+                return false;
+            }
+            for (var i = 2; i <= Math.sqrt(x); i++) {
+                if (x % i === 0) {
+                    return false;
+                }
+            }
+            return true;
+
+        }
+        function Tinh() {
+            var tong = 0;
+            var n = parseInt(document.getElementById('so').value);
+            if (n < 0) {
+                alert('Vui long nhap đúng gtri cua n !');
+                return;
+            }
+            for (var i = 2; i < n; i++) {
+                if (Songuyento(i)) {
+                    tong += i;
+                }
+            }
+            document.getElementById('kq').value = tong;
+        }
+    </script>
+
+    <body>
+        <form>
+            <table>
+                <tr>
+                    <th colspan="2">Tinh Tổng dãy số</th>
+                </tr>
+                <tr>
+                    <td><b>Nhập n : </b></td>
+                    <td><input class="a" id="so" type="number" placeholder="nhập n"></td>
+                </tr>
+                <tr>
+                    <td><b>Tổng dãy số</b></td>
+                    <td><input class="a" id="kq" type="number"></td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="text-align: center;">
+                        <input class="an" type="button" value="Tính" onclick="Tinh()">
+                        <input type="reset" value="Xoá" class="an">
+                    </td>
+                </tr>
+
+            </table>
+        </form>
+    </body>
+
+    </html>

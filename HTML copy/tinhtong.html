@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tinh Tong</title>
+    <style>
+        table {
+            background-color: chartreuse;
+            border: 2px solid black;
+            margin: 20px auto;
+        }
+
+        th,
+        td {
+            border: 1px solid black;
+            padding: 20px;
+        }
+    </style>
+    <script>
+        function Tinh() {
+            var str = window.document.nhap.chuoi.value;
+            var mang = str.split(",");
+            var sum = 0;
+            for (var i = 0; i < mang.length; i++) {
+                sum += parseInt(mang[i]);
+            }
+            window.document.nhap.tong.value = sum;
+        }
+    </script>
+</head>
+
+<body>
+    <form name="nhap">
+        <table>
+            <tr>
+                <th colspan="2"> Bang tinh tong </th>
+            </tr>
+            <tr>
+                <td> nhap chuoi : </td>
+                <td><input type="text" name="chuoi"></td>
+            </tr>
+            <tr>
+                <td> tong :</td>
+                <td><input type="number" name="tong"></td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="button" value="Tinh" onclick="Tinh()">
+                    <input type="reset" value="Xoá">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+
+</html>

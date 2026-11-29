@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taxi</title>
+    <style>
+        table {
+            background-color: lightblue;
+            margin: 20px auto;
+
+            border: 2px solid black;
+        }
+
+
+        th,
+        td {
+            padding: 5px;
+            border: 1px solid black;
+        }
+
+        .a {
+            width: 400px;
+
+        }
+
+        .an {
+            cursor: pointer;
+        }
+
+        .an:hover {
+            background-color: yellow;
+            color: red;
+        }
+    </style>
+    <script>
+        function Tong() {
+            var km = parseFloat(document.getElementById("sokm").value);
+            if (km < 0) {
+                alert("Vui lòng nhập lại số km hợp lệ !");
+                return;
+            }
+            var tongtien = 0;
+
+            if (km <= 10) {
+                tongtien = km * 15000;
+            } else if (km <= 50) {
+                tongtien = 10 * 15000 + (km - 10) * 12000;
+            } else if (km > 50) {
+                tongtien = 10 * 15000 + 40 * 12000 + (km - 50) * 9000;
+            }
+            document.getElementById("tien").value = tongtien.toLocaleString('vi-VN') + "VND";
+        }
+    </script>
+</head>
+
+<body>
+    <form>
+        <table>
+            <tr>
+                <th colspan="2"> Chương Trình Tính Tiền taxi </th>
+            </tr>
+            <tr>
+                <td><b>Số km đi được</b></td>
+                <td><input class="a" id="sokm" type="number" placeholder="nhập số km"></td>
+            </tr>
+            <tr>
+                <td>
+                    <b>Tiền Thanh toán</b>
+                </td>
+                <td><input class="a" id="tien" type="text" readonly></td>
+            </tr>
+            <tr style="text-align: center;">
+                <td colspan="2">
+                    <button class="an" onclick="Tong()">Tính</button>
+                    <input class="an" type="reset" value="Xoá">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+
+</html>
