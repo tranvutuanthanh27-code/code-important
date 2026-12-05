@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #header .diachi {
+            background-color: red;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            padding: 5px 10px;
+        }
+
+        #header .diachi .tt a {
+            text-decoration: none;
+            color: white;
+            padding: 0 5px;
+        }
+
+        #header #tk {
+            background-color: yellow;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 5px 50px;
+        }
+
+        #header #tk img {
+            width: 200px;
+            height: 50px;
+        }
+
+        #header #tk .o {
+            width: 300px
+        }
+
+        #header .lh:hover {
+            color: red;
+        }
+
+        #menu ul {
+            list-style-type: none;
+            background-color: #CCCCCC;
+            padding-left: 0;
+            width: 200px
+        }
+
+        #menu ul li {
+            border: 1px solid white;
+            padding: 10px;
+        }
+
+        #menu ul li a {
+            text-decoration: none;
+            color: black;
+            font-size: 16px;
+        }
+
+        #menu ul li a:hover {
+            color: #FFFF00;
+        }
+
+        #menu .sub-menu {
+            display: none;
+            position: absolute;
+            top: 0;
+            left: 100%
+        }
+
+        #menu li {
+            position: relative;
+        }
+
+        #menu li:hover .sub-menu {
+            display: block;
+        }
+
+        #menu .sub-menu {
+            background-color: white;
+        }
+
+        #menu .sub-menu a {
+            color: black;
+        }
+
+        #menu {
+            float: left;
+            width: 20%;
+        }
+
+        #content {
+            float: left;
+            width: 70%;
+        }
+
+        #content .dssanpham {
+            background-color: white;
+            justify-content: space-between;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px 10px;
+        }
+
+        #content .dssanpham .sp {
+            width: 20%;
+            border: 1px solid black;
+            align-items: center;
+            padding: 10px;
+            text-align: center;
+            font-size: 20px;
+
+        }
+
+        #content .dssanpham .sp img {
+            width: 100%;
+            height: 400px;
+        }
+
+        #content .sp .gia-giam {
+            color: red;
+        }
+
+        #content .sp .tensp:hover {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="header">
+        <div class="diachi">
+            <div class="dc1">
+                Dia chi so 928 Duong Lang - Dong Da - Ha Noi
+            </div>
+            <div class="tt">
+                <a href="#">Mua hang tu xa</a>
+                <a href="#">Tin tuc</a>
+                <a href="#">Khuyen mai</a>
+                <a href="#">Ban do</a>
+                <a href="#">Gioi Thieu</a>
+                <a href="#">Chinh Sach Bao Hanh</a>
+            </div>
+        </div>
+        <div id="tk">
+            <div>
+                <img src="loggo.png">
+            </div>
+            <div>
+                <input class="o" type="text" placeholder="Nhap san pham ban muon tim...">
+                <input type="submit" value="tim kiem">
+            </div>
+            <div>
+                <span class=lh>Lien he : 0386957821</span>
+            </div>
+        </div>
+    </div>
+    <div id="menu">
+        <ul>
+            <li><a href="#"> Galaxy Note ></a>
+                <ul class="sub-menu">
+                    <li><a>Galaxy Note 10+</a></li>
+                    <li><a>Note 8 N950</a></li>
+                    <li><a>Note 4 N910</a></li>
+
+                </ul>
+            </li>
+            <li><a href="#"> Galaxy S-series ></a></li>
+            <li><a href="#"> Galaxy A,E,J-series ></a></li>
+            <li><a href="#"> Galaxy Model 2018 ></a></li>
+            <li><a href="#"> Galaxy Model 2017 ></a></li>
+            <li><a href="#"> Galaxy Model 2016 ></a></li>
+            <li><a href="#"> Galaxy Tab ></a></li>
+            <li><a href="#"> Samsung Smart Watch ></a></li>
+        </ul>
+    </div>
+    <div id="content">
+        <div class="dssanpham">
+            <div class="sp">
+                <img src="cr7.jpeg">
+                <div class="tensp">PC Gaming intel Core i5-10400F</div>
+                <div class="gia">
+                    <span class="gia-goc">17.637.000d</span>
+                    <span class="gia-giam">14.000.000d</span>
+                </div>
+            </div>
+            <div class="sp">
+                <img src="cr7.jpeg">
+                <div class="tensp">PC Gaming intel Core i5-10400F</div>
+                <div class="gia">
+                    <span class="gia-goc">17.637.000d</span>
+                    <span class="gia-giam">14.000.000d</span>
+                </div>
+            </div>
+            <div class="sp">
+                <img src="cr7.jpeg">
+                <div class="tensp">PC Gaming intel Core i5-10400F</div>
+                <div class="gia">
+                    <span class="gia-goc">17.637.000d</span>
+                    <span class="gia-giam">14.000.000d</span>
+                </div>
+            </div>
+            <div class="sp">
+                <img src="cr7.jpeg">
+                <div class="tensp">PC Gaming intel Core i5-10400F</div>
+                <div class="gia">
+                    <span class="gia-goc">17.637.000d</span>
+                    <span class="gia-giam">14.000.000d</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
